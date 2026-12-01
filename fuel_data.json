@@ -2256,6 +2256,12 @@
             "city": "Timisoara",
             "fuel_type": "motorina",
             "price": 10.23
+        },
+        {
+            "timestamp": "2026-12-01 01:31:17 UTC",
+            "city": "Timisoara",
+            "fuel_type": "motorina",
+            "price": 10.23
         }
     ]
 }
